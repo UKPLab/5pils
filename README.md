@@ -85,13 +85,9 @@ $ python -m spacy download en_core_web_lg
 ```
 
 
-## Usage - downloading images
+## Usage - obtain the images
 
-To use the dataset, you need to collect the images using the following script. If you face issues downloading the images, please contact jonathan.tonglet@tu-darmstadt.de
-
-```
-$ python scripts/build_dataset_from_url.py
-```
+Please contact [Jonathan Tonglet](jonathan.tonglet@tu-darmstadt.de) to obtain the images. Place the images under dataset/processed_img/.
 
 ## Usage - evaluation
 
